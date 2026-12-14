@@ -315,8 +315,8 @@ importers:
         specifier: ^8.6.0
         version: 8.6.0(react@19.2.7)
       ky:
-        specifier: ^2.0.2
-        version: 2.0.2
+        specifier: ^2.3.0
+        version: 2.3.0
       motion:
         specifier: ^14.14.0
         version: 14.14.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
@@ -5288,8 +5288,8 @@ packages:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
     engines: {node: '>=0.10.0'}
 
-  ky@2.0.2:
-    resolution: {integrity: sha512-/GmXpo9F9W+f8n4Ivr2iH+7h7wL7jLbLKWkMlpflcCRb6kGjBfTlASEXaZ9qUgNTn4VgS0P2pwxxzQ4EM6Ulgg==}
+  ky@2.3.0:
+    resolution: {integrity: sha512-xHHet508jUmMN2J7v50YZLirF6+exNSm9EfBWZ3mDyO3bEhV6c77AWKws51SX7VIElm8UHU5TvDZCQ3mTnScIw==}
     engines: {node: '>=22'}
 
   language-subtag-registry@0.3.23:
@@ -11842,7 +11842,7 @@ snapshots:
 
   kind-of@6.0.3: {}
 
-  ky@2.0.2: {}
+  ky@2.3.0: {}
 
   language-subtag-registry@0.3.23: {}
 
